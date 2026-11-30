@@ -1,6 +1,6 @@
 const PASSWORD = "jennyteamo";
 
-const lockScreen = document.queryElementById("lock-screen");
+const lockScreen = document.getElementById("lock-screen");
 const letter = document.getElementById("letter");
 const form = document.getElementById("password-form");
 const passwordInput = document.getElementById("password");
@@ -9,7 +9,7 @@ const error = document.getElementById("password-error");
 form.addEventListener("submit", (event) => {
   event.preventDefault();
 
-  if (passwordInput.value === PASSWORD) {
+  if (passwordInput.value.trim().toLowerCase() === PASSWORD) {
     lockScreen.style.transition = "opacity .55s ease, transform .55s ease";
     lockScreen.style.opacity = "0";
     lockScreen.style.transform = "scale(1.02)";
@@ -17,7 +17,9 @@ form.addEventListener("submit", (event) => {
     window.setTimeout(() => {
       lockScreen.hidden = true;
       letter.hidden = false;
-      window.scrollTo({ top: 0, behavior: "instant" });
+      letter.setAttribute("aria-hidden", "false");
+      window.scrollTo(0, 0);
+      document.body.style.overflow = "auto";
     }, 550);
   } else {
     error.textContent = "Senha incorreta. Tente mais uma vez.";
