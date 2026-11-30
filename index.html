@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff7f8" />
+    <title>Jenny, eu te amo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,600&family=Sacramento&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="lock-screen" class="lock-screen">
+      <div class="lock-glow"></div>
+      <main class="lock-card">
+        <div class="lock-heart" aria-hidden="true">♥</div>
+        <p class="eyebrow">UMA CARTA PARA VOCÊ</p>
+        <h1>Jenny</h1>
+        <p class="lock-copy">Esta página guarda palavras que vêm do coração.</p>
+        <form id="password-form" autocomplete="off">
+          <label for="password">Digite a senha</label>
+          <div class="password-row">
+            <input
+              id="password"
+              name="password"
+              type="password"
+              placeholder="Nossa senha"
+              aria-describedby="password-error"
+              required
+            />
+            <button type="submit" aria-label="Abrir carta">
+              <span>Entrar</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+          <p id="password-error" class="password-error" role="alert"></p>
+        </form>
+      </main>
+    </div>
+
+    <main id="letter" class="letter" hidden>
+      <div class="ambient ambient-one"></div>
+      <div class="ambient ambient-two"></div>
+
+      <section class="hero">
+        <nav aria-label="Principal">
+          <div class="nav-mark">J<span>♥</span></div>
+          <button id="sound-toggle" class="sound-toggle" type="button" aria-pressed="false">
+            <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>Leitura</span>
+          </button>
+        </nav>
+
+        <div class="hero-content">
+          <p class="hero-kicker">DE MIM, PARA VOCÊ</p>
+          <h2>Jenny, <em>eu te amo</em></h2>
+          <p class="hero-copy">
+            Mesmo nos dias difíceis, existe em mim uma certeza: você é especial
+            para mim, e eu quero fazer melhor.
+          </p>
+          <a class="scroll-cue" href="#about">
+            <span>Ler minha carta</span>
+            <span class="arrow">↓</span>
+          </a>
+        </div>
+
+        <div class="flower flower-left" aria-hidden="true">
+          <span class="stem"></span>
+          <span class="leaf leaf-a"></span>
+          <span class="leaf leaf-b"></span>
+          <span class="bloom bloom-a"></span>
+          <span class="bloom bloom-b"></span>
+          <span class="bloom bloom-c"></span>
+        </div>
+      </section>
+
+      <section id="about" class="message-section">
+        <p class="section-number">01 — MEU PEDIDO</p>
+        <div class="message-grid">
+          <h3>Sinto muito por tudo o que aconteceu.</h3>
+          <div class="message-copy">
+            <p>
+              Não quero esconder minhas falhas nem diminuir o que você sentiu.
+              Sei que palavras podem não apagar tudo, mas eu preciso dizer:
+              <strong>eu me arrependo</strong> e quero aprender a cuidar melhor de você.
+            </p>
+            <p>
+              Obrigado por cada momento, cada conversa e cada parte de você
+              que tornou meus dias mais leves. Você merece respeito, paciência,
+              presença e um amor que seja demonstrado nas atitudes.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="promises-section">
+        <p class="section-number">02 — DAQUI PARA FRENTE</p>
+        <div class="promises">
+          <article>
+            <span>01</span>
+            <h4>Ouvir com atenção</h4>
+            <p>Sem pressa para responder e sem deixar seus sentimentos menores.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h4>Cuidar com ações</h4>
+            <p>Ser alguém de palavra, presença e compromisso.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h4>Amar com carinho</h4>
+            <p>Com respeito a você, ao seu tempo e a tudo que há de importante.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="closing">
+        <div class="closing-heart" aria-hidden="true">♥</div>
+        <p class="section-number">UM ÚLTIMO ABRAÇO EM PALAVRAS</p>
+        <h3>Você continua sendo muito importante pra mim.</h3>
+        <p>
+          Jenny, eu te amo. De verdade. E sinto muito por ter machucado,
+          pelo que aconteceu e por tudo que eu poderia ter feito melhor.
+        </p>
+        <div class="signature">Com amor, de coração</div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
