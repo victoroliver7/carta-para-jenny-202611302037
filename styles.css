@@ -336,6 +336,21 @@ button, input { font: inherit; }
   padding: 90px max(24px, calc((100% - 1180px) / 2)) 100px;
 }
 .promises-section .section-number { margin-bottom: 40px; }
+.apology-copy {
+  max-width: 880px;
+  color: #655a5a;
+  line-height: 1.85;
+  font-size: 16px;
+}
+.apology-copy h3 {
+  margin: 0 0 24px;
+  color: var(--ink);
+  font-family: "Playfair Display", serif;
+  font-size: clamp(36px, 5vw, 56px);
+  line-height: 1.05;
+}
+.apology-copy p { margin: 0 0 24px; }
+.apology-copy strong { color: var(--deep-rose); }
 .promises {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
