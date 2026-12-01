@@ -161,10 +161,11 @@ button, input { font: inherit; }
   min-height: 100vh;
   position: relative;
   background:
-    linear-gradient(90deg, rgba(255,250,247,.98) 0%, rgba(255,250,247,.88) 48%, rgba(255,250,247,.18) 100%),
-    radial-gradient(circle at 82% 35%, #edcbd0 0, #f5dfde 22%, transparent 44%),
-    linear-gradient(135deg, #fffaf7, #efdbd9);
+    linear-gradient(90deg, rgba(255,248,225,.9) 0%, rgba(255,248,225,.82) 48%, rgba(255,248,225,.56) 100%),
+    url("assets/sunflower-background-retouched.png") center / cover no-repeat;
 }
+
+.hero .flower { display: none; }
 
 .hero nav {
   height: 92px;
